@@ -1,0 +1,6 @@
+/* Só do qs-smartphone (carregado pelo index.html): a área segura da moldura do celular e dos dobráveis. */
+:root{--qs-safe-top:54px;--qs-safe-bottom:34px;--qs-safe-right:0px}
+@media(min-aspect-ratio:13/20) and (max-aspect-ratio:704/1000){:root{--qs-safe-right:17.6vw;--qs-safe-top:18px}}
+@media(min-aspect-ratio:6/5){:root{--qs-safe-right:8.66vw;--qs-safe-top:18px}}
+/* Galaxy Fold aberto (~0.90): a barra de tarefas da Quasar (3.75rem, ~6% da altura) cobre o fim do iframe */
+@media (min-aspect-ratio:4/5) and (max-aspect-ratio:6/5){:root{--qs-safe-bottom:max(34px,6.4vh,env(safe-area-inset-bottom))}}
